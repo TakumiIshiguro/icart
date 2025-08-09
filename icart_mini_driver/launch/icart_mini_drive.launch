@@ -16,8 +16,8 @@
     <remap from="/scan" to="$(arg scan_topic)"/>
     <param name="frame_id" value="$(arg scan_frame)"/>
     <param name="publish_multiecho" value="false"/>
-    <param name="angle_min" value="-1.57"/>
-    <param name="angle_max" value="1.57"/>
+    <param name="angle_min" value="-2.09"/>
+    <param name="angle_max" value="2.09"/>
    </node>
 
   <node name="icart_mini_driver_node" pkg="icart_mini_driver" output="screen" type="icart_mini_driver_node"/>
